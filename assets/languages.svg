@@ -6,53 +6,53 @@
 <text x="38" y="30" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#fabd2f" letter-spacing="2.5">LANGUAGES</text>
 <text x="38" y="44" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#7c6f64">6 languages · 22 repos · 13.5 MB</text>
 <rect x="26" y="54" width="408" height="10" rx="5" fill="#3c3836"/>
-<rect x="26" y="54" width="145.99" height="10" fill="#dea584" clip-path="url(#segClip)"/>
-<rect x="171.99" y="54" width="93.55" height="10" fill="#f1e05a" clip-path="url(#segClip)"/>
-<rect x="265.54" y="54" width="70.56" height="10" fill="#7F52FF" clip-path="url(#segClip)"/>
-<rect x="336.1" y="54" width="35.08" height="10" fill="#9b9b9b" clip-path="url(#segClip)"/>
-<rect x="371.18" y="54" width="32.03" height="10" fill="#3178c6" clip-path="url(#segClip)"/>
-<rect x="403.21000000000004" y="54" width="30.78" height="10" fill="#F05138" clip-path="url(#segClip)"/>
+<rect x="26" y="54" width="145.88" height="10" fill="#dea584" clip-path="url(#segClip)"/>
+<rect x="171.88" y="54" width="93.79" height="10" fill="#f1e05a" clip-path="url(#segClip)"/>
+<rect x="265.67" y="54" width="70.51" height="10" fill="#7F52FF" clip-path="url(#segClip)"/>
+<rect x="336.18" y="54" width="35.06" height="10" fill="#9b9b9b" clip-path="url(#segClip)"/>
+<rect x="371.24" y="54" width="32.01" height="10" fill="#3178c6" clip-path="url(#segClip)"/>
+<rect x="403.25" y="54" width="30.75" height="10" fill="#F05138" clip-path="url(#segClip)"/>
 <line x1="26" y1="78" x2="434" y2="78" stroke="#504945" stroke-opacity=".55"/>
 <circle cx="31" cy="98" r="5" fill="#dea584"/>
 <text x="44" y="102" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#ebdbb2">Rust</text>
 <text x="434" y="102" font-family="ui-monospace,'Cascadia Code','Segoe UI Mono','Roboto Mono',monospace" font-size="12" font-weight="700" fill="#dea584" text-anchor="end">35.8%</text>
 <rect x="26" y="110" width="408" height="4" rx="2" fill="#3c3836"/>
-<rect x="26" y="110" width="145.99" height="4" rx="2" fill="#dea584" opacity=".9"/>
+<rect x="26" y="110" width="145.88" height="4" rx="2" fill="#dea584" opacity=".9"/>
 <text x="26" y="126" font-family="ui-monospace,'Cascadia Code','Segoe UI Mono','Roboto Mono',monospace" font-size="9.5" fill="#7c6f64">4.8 MB  ·  1 repo</text>
 <line x1="26" y1="138" x2="434" y2="138" stroke="#3c3836" stroke-dasharray="3 5" opacity=".6"/>
 <circle cx="31" cy="152" r="5" fill="#f1e05a"/>
 <text x="44" y="156" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#ebdbb2">JavaScript</text>
-<text x="434" y="156" font-family="ui-monospace,'Cascadia Code','Segoe UI Mono','Roboto Mono',monospace" font-size="12" font-weight="700" fill="#f1e05a" text-anchor="end">22.9%</text>
+<text x="434" y="156" font-family="ui-monospace,'Cascadia Code','Segoe UI Mono','Roboto Mono',monospace" font-size="12" font-weight="700" fill="#f1e05a" text-anchor="end">23.0%</text>
 <rect x="26" y="164" width="408" height="4" rx="2" fill="#3c3836"/>
-<rect x="26" y="164" width="93.55" height="4" rx="2" fill="#f1e05a" opacity=".9"/>
+<rect x="26" y="164" width="93.79" height="4" rx="2" fill="#f1e05a" opacity=".9"/>
 <text x="26" y="180" font-family="ui-monospace,'Cascadia Code','Segoe UI Mono','Roboto Mono',monospace" font-size="9.5" fill="#7c6f64">3.1 MB  ·  2 repos</text>
 <line x1="26" y1="192" x2="434" y2="192" stroke="#3c3836" stroke-dasharray="3 5" opacity=".6"/>
 <circle cx="31" cy="206" r="5" fill="#7F52FF"/>
 <text x="44" y="210" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#ebdbb2">Kotlin</text>
 <text x="434" y="210" font-family="ui-monospace,'Cascadia Code','Segoe UI Mono','Roboto Mono',monospace" font-size="12" font-weight="700" fill="#7F52FF" text-anchor="end">17.3%</text>
 <rect x="26" y="218" width="408" height="4" rx="2" fill="#3c3836"/>
-<rect x="26" y="218" width="70.56" height="4" rx="2" fill="#7F52FF" opacity=".9"/>
+<rect x="26" y="218" width="70.51" height="4" rx="2" fill="#7F52FF" opacity=".9"/>
 <text x="26" y="234" font-family="ui-monospace,'Cascadia Code','Segoe UI Mono','Roboto Mono',monospace" font-size="9.5" fill="#7c6f64">2.3 MB  ·  4 repos</text>
 <line x1="26" y1="246" x2="434" y2="246" stroke="#3c3836" stroke-dasharray="3 5" opacity=".6"/>
 <circle cx="31" cy="260" r="5" fill="#9b9b9b"/>
 <text x="44" y="264" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#ebdbb2">C</text>
 <text x="434" y="264" font-family="ui-monospace,'Cascadia Code','Segoe UI Mono','Roboto Mono',monospace" font-size="12" font-weight="700" fill="#9b9b9b" text-anchor="end">8.6%</text>
 <rect x="26" y="272" width="408" height="4" rx="2" fill="#3c3836"/>
-<rect x="26" y="272" width="35.08" height="4" rx="2" fill="#9b9b9b" opacity=".9"/>
+<rect x="26" y="272" width="35.06" height="4" rx="2" fill="#9b9b9b" opacity=".9"/>
 <text x="26" y="288" font-family="ui-monospace,'Cascadia Code','Segoe UI Mono','Roboto Mono',monospace" font-size="9.5" fill="#7c6f64">1.2 MB  ·  1 repo</text>
 <line x1="26" y1="300" x2="434" y2="300" stroke="#3c3836" stroke-dasharray="3 5" opacity=".6"/>
 <circle cx="31" cy="314" r="5" fill="#3178c6"/>
 <text x="44" y="318" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#ebdbb2">TypeScript</text>
-<text x="434" y="318" font-family="ui-monospace,'Cascadia Code','Segoe UI Mono','Roboto Mono',monospace" font-size="12" font-weight="700" fill="#3178c6" text-anchor="end">7.9%</text>
+<text x="434" y="318" font-family="ui-monospace,'Cascadia Code','Segoe UI Mono','Roboto Mono',monospace" font-size="12" font-weight="700" fill="#3178c6" text-anchor="end">7.8%</text>
 <rect x="26" y="326" width="408" height="4" rx="2" fill="#3c3836"/>
-<rect x="26" y="326" width="32.03" height="4" rx="2" fill="#3178c6" opacity=".9"/>
+<rect x="26" y="326" width="32.01" height="4" rx="2" fill="#3178c6" opacity=".9"/>
 <text x="26" y="342" font-family="ui-monospace,'Cascadia Code','Segoe UI Mono','Roboto Mono',monospace" font-size="9.5" fill="#7c6f64">1.1 MB  ·  1 repo</text>
 <line x1="26" y1="354" x2="434" y2="354" stroke="#3c3836" stroke-dasharray="3 5" opacity=".6"/>
 <circle cx="31" cy="368" r="5" fill="#F05138"/>
 <text x="44" y="372" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#ebdbb2">Swift</text>
 <text x="434" y="372" font-family="ui-monospace,'Cascadia Code','Segoe UI Mono','Roboto Mono',monospace" font-size="12" font-weight="700" fill="#F05138" text-anchor="end">7.5%</text>
 <rect x="26" y="380" width="408" height="4" rx="2" fill="#3c3836"/>
-<rect x="26" y="380" width="30.78" height="4" rx="2" fill="#F05138" opacity=".9"/>
+<rect x="26" y="380" width="30.75" height="4" rx="2" fill="#F05138" opacity=".9"/>
 <text x="26" y="396" font-family="ui-monospace,'Cascadia Code','Segoe UI Mono','Roboto Mono',monospace" font-size="9.5" fill="#7c6f64">1.0 MB  ·  2 repos</text>
 <line x1="26" y1="420" x2="434" y2="420" stroke="#504945" stroke-opacity=".4"/>
 <text x="26" y="438" font-family="ui-monospace,'Cascadia Code','Segoe UI Mono','Roboto Mono',monospace" font-size="9.5" fill="#7c6f64">updated Dec 2026</text>
